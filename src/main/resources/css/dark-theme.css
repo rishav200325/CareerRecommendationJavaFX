@@ -1,0 +1,4 @@
+
+.root { -fx-background-color: #1e1e1e; -fx-font-family: 'Segoe UI', Tahoma, Arial; }
+.label { -fx-text-fill: #eaeaea; }
+.button { -fx-background-color: #2b6ef6; -fx-text-fill: white; }
